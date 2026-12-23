@@ -3267,7 +3267,21 @@ const studentData = [
       { name: 'PRECTICAL 2', marks: 72 },
       { name: 'PRECTICAL 3', marks: 74 }
     ]
-  }
+  },
+{
+  "id": 168,
+  "name": "CHAUHAN RAJKUMAR GOVINDBHAI",
+  "course": "SIX MONTH FIREMAN",
+  "batch": "2024",
+  "enrollment_no": "CIFSE00UN60722",
+  "subjects": [
+    { "name": "Fire Engineering Science", "marks": 75 },
+    { "name": "Fire Fighting Technology", "marks": 69 },
+    { "name": "Fire Ground Communication", "marks": 72 },
+    { "name": "Organisation & Acts", "marks": 58 }
+  ]
+}
+
 ];
 
 
