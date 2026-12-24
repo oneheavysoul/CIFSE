@@ -3280,8 +3280,27 @@ const studentData = [
     { "name": "Fire Ground Communication", "marks": 72 },
     { "name": "Organisation & Acts", "marks": 58 }
   ]
+},
+{
+  "id": 169,
+  "name": "DENISH KISHORBHAI BAMBHANIYA",
+  "course": "DFSE",
+  "batch": "XI",
+  "enrollment_no": "CIFSE00UN00435",
+  "subjects": [
+    { "name": "F.E.S.C.", "marks": 72 },
+    { "name": "S.O.A", "marks": 68 },
+    { "name": "S.B.C", "marks": 74 },
+    { "name": "F.F.F.I", "marks": 58 },
+    { "name": "S.F.H", "marks": 72 },
+    { "name": "R.E.M", "marks": 77 },
+    { "name": "F.A.P", "marks": 63 },
+    { "name": "S.M", "marks": 70 },
+    { "name": "PRECTICAL 1", "marks": 57 },
+    { "name": "PRECTICAL 2", "marks": 82 },
+    { "name": "PRECTICAL 3", "marks": 74 }
+  ]
 }
-
 ];
 
 
